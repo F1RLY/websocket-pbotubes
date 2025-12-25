@@ -1,0 +1,23 @@
+{
+  "name": "websocket-pbotubes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/F1RLY/websocket-pbotubes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/F1RLY/websocket-pbotubes/issues"
+  },
+  "homepage": "https://github.com/F1RLY/websocket-pbotubes#readme",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
